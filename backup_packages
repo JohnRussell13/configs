@@ -18,6 +18,7 @@ efibootmgr
 exiv2
 fclones
 firefox
+freetube-bin
 gallery-dl
 gimp
 git
@@ -51,6 +52,7 @@ rsync
 rustup
 simple-mtpfs
 sshfs
+steam
 sudo
 sway
 swaybg
@@ -77,7 +79,6 @@ wofi
 wvkbd
 xdg-desktop-portal-wlr
 xorg-xwayland
-youtube-local
 youtube-tui-full-bin
 zathura
 zathura-pdf-mupdf
@@ -85,4 +86,5 @@ zathura-pdf-mupdf
 brightnessctl
 iwd
 less
+llvm
 yt-dlp-git

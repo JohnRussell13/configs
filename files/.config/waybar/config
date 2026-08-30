@@ -4,7 +4,7 @@
 
   "modules-left": ["sway/workspaces", "custom/plus"],
   "modules-center": ["clock"],
-  "modules-right": ["network", "custom/ping", "custom/vpn", "pulseaudio#output", "custom/vol_up", "custom/vol_down", "pulseaudio#input", "custom/firefox", "custom/wvkbd", "custom/wofi"],
+  "modules-right": ["network", "custom/ping", "custom/vpn", "pulseaudio#output", "custom/vol_up", "custom/vol_down", "pulseaudio#input", "custom/firefox", "custom/wvkbd", "custom/wofi", "custom/bluetooth"],
 
   "custom/plus": {
     "format": "+",
@@ -82,6 +82,12 @@
   "custom/wofi": {
     "format": "Wofi",
     "on-click": "exec wofi --show drun",
+    "tooltip": false
+  },
+
+  "custom/bluetooth": {
+    "format": "Bluetooth",
+    "on-click": "~/.config/waybar/bluetooth.sh",
     "tooltip": false
   }
 }

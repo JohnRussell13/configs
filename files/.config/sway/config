@@ -120,8 +120,6 @@ input "10176:2137:wch.cn_TouchScreen" {
     map_to_output DP-2
 }
 
-exec_always youtube-local &
-
 exec_always wl-copy -c
 
 exec_always rm /home/alex/.bash_history
