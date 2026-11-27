@@ -3,7 +3,6 @@
 alacritty
 amd-ucode
 amfora
-android-tools
 audacity
 base
 base-devel
@@ -28,11 +27,9 @@ grub
 imv
 linux
 linux-firmware
-minecraft-launcher
 mpv
 neovim
 networkmanager
-nordvpn-bin
 npm
 ntp
 pacseek
@@ -41,7 +38,7 @@ paru
 paru-debug
 pavucontrol
 pipewire-pulse
-prismlauncher
+proton-vpn-cli
 prusa-slicer
 python-debugpy
 python-uv
@@ -79,12 +76,10 @@ wofi
 wvkbd
 xdg-desktop-portal-wlr
 xorg-xwayland
-youtube-tui-full-bin
 zathura
 zathura-pdf-mupdf
 
 brightnessctl
 iwd
 less
-llvm
-yt-dlp-git
+yt-dlp

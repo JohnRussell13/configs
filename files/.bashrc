@@ -10,6 +10,7 @@ alias grep='grep --color=auto'
 PS1='[\u@\h \W]\$ '
 alias ll='ls -la'
 alias np='unshare -rn nvim --clean -n -c "set nobackup noswapfile noundofile"'
+alias fadd='./documents/films/add.sh'
 alias t2m='~/code/t2m/target/debug/t2m'
 
 export VISUAL=nvim

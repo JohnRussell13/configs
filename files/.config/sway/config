@@ -120,6 +120,9 @@ input "10176:2137:wch.cn_TouchScreen" {
     map_to_output DP-2
 }
 
+# Set resolution to full hd
+output DP-1 mode 1920x1080@60Hz
+
 exec_always wl-copy -c
 
 exec_always rm /home/alex/.bash_history

@@ -36,7 +36,8 @@
     "exec": "~/.config/waybar/vpn.sh",
     "interval": 5,
     "format": "{}",
-    "tooltip": false
+    "tooltip": false,
+    "on-click": "~/.config/waybar/vpn.sh toggle"
   },
 
   "pulseaudio#output": {
