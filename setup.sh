@@ -4,13 +4,6 @@
 set -euo pipefail
 cd "$(dirname "$(readlink -f "$0")")"
 
-echo "==> Enabling multilib (needed by Steam)"
-sudo sed -i '/^#\[multilib\]$/,/^#Include/ s/^#//' /etc/pacman.conf
-
-echo "==> Setting up Rust (needed to build paru)"
-sudo pacman -Syu --needed --noconfirm base-devel git rustup
-rustup default stable
-
 echo "==> Installing packages"
 ./packages.sh
 xargs -r cargo install --locked < cargo_bins

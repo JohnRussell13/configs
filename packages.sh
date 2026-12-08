@@ -3,6 +3,13 @@ set -euo pipefail
 
 PKG_FILE=backup_packages
 
+echo "==> Enabling multilib (needed by Steam)"
+sudo sed -i '/^#\[multilib\]$/,/^#Include/ s/^#//' /etc/pacman.conf
+
+echo "==> Setting up Rust (needed to build paru)"
+sudo pacman -Syu --needed --noconfirm base-devel git rustup
+rustup default stable
+
 # Ensure paru exists
 if ! command -v paru >/dev/null; then
     tmp=$(mktemp -d)
