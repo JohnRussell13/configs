@@ -1,15 +1,1 @@
-Set default image viewer program
-
-xdg-mime default imv.desktop image/jpeg
-xdg-mime default imv.desktop image/png
-xdg-mime default imv.desktop image/gif
-xdg-mime default imv.desktop image/webp
-xdg-mime default imv.desktop image/tiff
-
-Screen sharing: works after packages + files are restored. Share entire screen, click monitor.
-
-Phone file access: run phone_server.sh after packages.sh
 Microphone volume TODO
-
-Rust:
-rustup default stable

@@ -10,7 +10,6 @@ blender
 bluez
 bluez-utils
 calc
-circom-git
 codelldb-bin
 ddgr
 efibootmgr
@@ -35,11 +34,11 @@ ntp
 pacseek
 pandoc-bin
 paru
-paru-debug
 pavucontrol
 pipewire-pulse
 proton-vpn-cli
 prusa-slicer
+python
 python-debugpy
 python-uv
 qemu-base

@@ -5,14 +5,11 @@ PKG_FILE=backup_packages
 
 # Ensure paru exists
 if ! command -v paru >/dev/null; then
-    sudo pacman -S --needed --noconfirm base-devel git
     tmp=$(mktemp -d)
     git clone https://aur.archlinux.org/paru.git "$tmp/paru"
     (cd "$tmp/paru" && makepkg -si --noconfirm)
     rm -rf "$tmp"
 fi
-
-sudo pacman -Syu --noconfirm
 
 # Read file into two arrays split by empty line
 mapfile -t lines <"$PKG_FILE"
@@ -27,7 +24,9 @@ for pkg in "${lines[@]}"; do
 done
 
 # Install
+if ((${#deps[@]})); then
+    paru -S --needed --asdeps "${deps[@]}"
+fi
 paru -S --needed "${explicit[@]}"
-paru -S --needed --asdeps "${deps[@]}"
 
 echo "All packages installed."
