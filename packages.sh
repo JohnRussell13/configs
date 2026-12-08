@@ -19,10 +19,10 @@ mapfile -t lines <"$PKG_FILE"
 
 explicit=()
 deps=()
-target=explicit
+declare -n target=explicit
 
 for pkg in "${lines[@]}"; do
-    [[ -z "$pkg" ]] && { target=deps; continue; }
+    [[ -z "$pkg" ]] && { declare -n target=deps; continue; }
     target+=("$pkg")
 done
 
