@@ -9,6 +9,8 @@ if ! command -v paru >/dev/null; then
     git clone https://aur.archlinux.org/paru.git "$tmp/paru"
     (cd "$tmp/paru" && makepkg -si --noconfirm)
     rm -rf "$tmp"
+    # Building paru also installs paru-debug, which isn't needed
+    sudo pacman -Rns --noconfirm paru-debug || true
 fi
 
 # Read file into two arrays split by empty line

@@ -13,7 +13,7 @@ rustup default stable
 
 echo "==> Installing packages"
 ./packages.sh
-cargo install --locked espflash
+xargs -r cargo install --locked < cargo_bins
 
 echo "==> Restoring configs"
 rsync -a files/ ~/
